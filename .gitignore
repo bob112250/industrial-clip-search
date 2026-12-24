@@ -7,3 +7,4 @@ index/
 models/
 *.npy
 *.parquet
+.vscode/
